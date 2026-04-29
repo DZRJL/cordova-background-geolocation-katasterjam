@@ -1,0 +1,28 @@
+// Kotlin 1.8+ merged kotlin-stdlib-jdk7 / -jdk8 into the main kotlin-stdlib jar.
+// Other Cordova plugins still drag in the old 1.6.0 split artefacts, which collide
+// with the unified 1.8.22 stdlib that cordova-android 13 / AGP 8 ship with
+// (`Duplicate class kotlin.collections.jdk8.CollectionsJDK8Kt`).
+//
+// `resolutionStrategy.eachDependency` does NOT reliably retarget the splits under
+// AGP 8's variant-aware resolution, so we exclude them outright. Their classes are
+// already present in the unified stdlib, so the exclusion is safe.
+configurations.configureEach {
+    exclude group: 'org.jetbrains.kotlin', module: 'kotlin-stdlib-jdk7'
+    exclude group: 'org.jetbrains.kotlin', module: 'kotlin-stdlib-jdk8'
+}
+
+dependencies {
+    // logback
+    implementation 'com.github.tony19:logback-android:1.1.1-9'
+    implementation 'org.slf4j:slf4j-api:1.7.21'
+    // android-permissions
+    implementation('io.github.nishkarsh:android-permissions:0.1.7') {
+        exclude group: 'com.android.support', module: 'appcompat-v7'
+    }
+    // promises
+    implementation 'com.github.jparkie:promise:1.0.3'
+}
+
+android {
+    useLibrary 'org.apache.http.legacy'
+}

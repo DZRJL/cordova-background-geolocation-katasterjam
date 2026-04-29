@@ -1,0 +1,44 @@
+{
+  "name": "cordova-background-geolocation-katasterjam",
+  "version": "2.0.8-katasterjam.5",
+  "description": "Cordova Background Geolocation Plugin (KatasterJam fork of haylltd 2.0.8 with Android 13/14/15 patches)",
+  "main": "./www/BackgroundGeolocation.js",
+  "types": "./www/BackgroundGeolocation.d.ts",
+  "cordova": {
+    "id": "cordova-background-geolocation-katasterjam",
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "vendored from git+https://github.com/haylltd/cordova-background-geolocation-plugin.git@2.0.8"
+  },
+  "keywords": [
+    "gps",
+    "location",
+    "geolocation",
+    "background",
+    "ecosystem:cordova",
+    "cordova-android",
+    "cordova-ios",
+    "cordova",
+    "phonegap"
+  ],
+  "engines": {
+    "cordovaDependencies": {
+      "1.0.0": {
+        "cordova": ">=8.0.0",
+        "cordova-android": ">=8.0.0",
+        "cordova-ios": ">=6.0.0"
+      }
+    }
+  },
+  "author": "",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/haylltd/cordova-background-geolocation-plugin/issues"
+  },
+  "homepage": "https://github.com/haylltd/cordova-background-geolocation-plugin#readme"
+}
