@@ -14,7 +14,7 @@ import androidx.core.app.NotificationCompat;
 
 import com.marianhello.bgloc.ResourceResolver;
 import com.marianhello.bgloc.service.LocationServiceIntentBuilder;
-import com.marianhello.bgloc.service.LocationServiceIntentBuilder.CommandId;
+import com.marianhello.bgloc.service.CommandId;
 import com.marianhello.logging.LoggerManager;
 
 public class NotificationHelper {
